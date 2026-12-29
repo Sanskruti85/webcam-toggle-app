@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device,initial-scale=1.0">
+    </head>
+    <body>
+        <h1>my camera app</h1>
+        
+        <button onclick="openCamera()">Start Camera</button>
+        <button onclick="stopCamera()">stopCamera</button>
+        <video id="camera" class="video" autoplay playsinline></video>
+        <button onclick="takePhoto()">takephoto</button>
+        <canvas id="canvas" hidden></canvas>
+        <script src="cam.js"></script>
+    </body>
+
+</html>
